@@ -1,0 +1,9 @@
+.country{
+    border: 2px solid tomato;
+    border-radius: 15px;
+    padding: 10px;
+    background-color: rgb(196, 196, 196);
+}
+.country-visited{
+    background-color: hotpink;
+}
